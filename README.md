@@ -1,4 +1,7 @@
-- 👋 Hi, I'm Zain, a Software Engineer at [@Skyscanner](https://www.skyscanner.net/), based in the 🇬🇧. I work on the mobile web and desktop flights page for the company, which serves over 100 million travelers worldwide.
-- 👀 I’m interested in building personal finance management and Unity projects.
-- 🌱 I’m currently learning Remix and Next.js.
-- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/zainsra7/) to collaborate or discuss opportunities.
+👋 Hey, I'm **Zain** — a Senior Software Engineer at [Skyscanner](https://github.com/Skyscanner), based in the UK.
+
+🚀 I work on the flights web experience in Explore, helping travellers find great ways to discover the world.
+
+💡 I enjoy teaching and upskilling engineers, and I build projects around personal finance and budgeting.
+
+📫 Let’s connect on [LinkedIn](https://www.linkedin.com/in/zainsra7/) — always open to chats, ideas, and collaborations.
